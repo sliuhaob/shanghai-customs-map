@@ -1,0 +1,1132 @@
+{
+  "records": [
+    {
+      "id": 1,
+      "name": "浦东国际机场海关",
+      "original": "上海市启航路866号"
+    },
+    {
+      "id": 2,
+      "name": "浦东海关",
+      "original": "上海市浦东新区民生路1208号一楼报关大厅",
+      "detail": "一楼报关大厅"
+    },
+    {
+      "id": 3,
+      "name": "浦东海关",
+      "original": "金桥办综保区报关大厅（上海市浦东新区华东路5021号）",
+      "detail": "金桥办综保区报关大厅"
+    },
+    {
+      "id": 4,
+      "name": "浦东海关",
+      "original": "金桥办惠南报关大厅（上海市浦东新区惠南镇城南路380号）",
+      "detail": "金桥办惠南报关大厅"
+    },
+    {
+      "id": 5,
+      "name": "虹桥机场海关",
+      "original": "上海市空港一路311号"
+    },
+    {
+      "id": 6,
+      "name": "浦江海关",
+      "original": "上海市杨树浦路18号"
+    },
+    {
+      "id": 7,
+      "name": "外港海关",
+      "original": "上海市浦东新区港建路889号"
+    },
+    {
+      "id": 8,
+      "name": "宝山海关",
+      "original": "上海市宝杨路1号2弄零点广场5楼",
+      "detail": "5楼"
+    },
+    {
+      "id": 9,
+      "name": "宝山海关",
+      "original": "上海市宝杨路1号2弄零点广场1楼报关大厅",
+      "detail": "1楼报关大厅"
+    },
+    {
+      "id": 10,
+      "name": "洋山海关",
+      "original": "上海市浦东新区水芸路980号"
+    },
+    {
+      "id": 11,
+      "name": "车站海关",
+      "original": "上海市静安区秣陵路355号17楼",
+      "detail": "17楼"
+    },
+    {
+      "id": 12,
+      "name": "邮局海关",
+      "original": "上海市武定路458号20楼",
+      "detail": "20楼"
+    },
+    {
+      "id": 13,
+      "name": "黄浦海关",
+      "original": "上海市黄浦区淮海中路8号兰生大厦7楼、16楼、17楼",
+      "detail": "7楼、16楼、17楼"
+    },
+    {
+      "id": 14,
+      "name": "徐汇海关",
+      "original": "上海市徐汇区宜山路900号C座7楼",
+      "detail": "C座7楼"
+    },
+    {
+      "id": 15,
+      "name": "虹口海关",
+      "original": "上海市江杨南路9号（本部）",
+      "detail": "本部"
+    },
+    {
+      "id": 16,
+      "name": "虹口海关",
+      "original": "上海市杨树浦路18号8楼（窗口）",
+      "detail": "8楼窗口"
+    },
+    {
+      "id": 17,
+      "name": "杨浦海关",
+      "original": "上海市杨浦区周家嘴路3688号云工场大厦北楼6楼",
+      "detail": "北楼6楼"
+    },
+    {
+      "id": 18,
+      "name": "莘庄海关",
+      "original": "上海市闵行区沪闵路6209号"
+    },
+    {
+      "id": 19,
+      "name": "嘉定海关",
+      "original": "嘉罗公路221号"
+    },
+    {
+      "id": 20,
+      "name": "嘉定海关",
+      "original": "宝钱公路4500号"
+    },
+    {
+      "id": 21,
+      "name": "金山海关",
+      "original": "卫新路11号、金一东路9号"
+    },
+    {
+      "id": 22,
+      "name": "金山海关",
+      "original": "奉贤区环华路8号（化工办）",
+      "detail": "化工办"
+    },
+    {
+      "id": 23,
+      "name": "松江海关",
+      "original": "上海市松江区荣乐东路2001号"
+    },
+    {
+      "id": 24,
+      "name": "青浦海关",
+      "original": "上海市青浦区北青公路8118号"
+    },
+    {
+      "id": 25,
+      "name": "奉贤海关",
+      "original": "解放东路123号（本部）",
+      "detail": "本部"
+    },
+    {
+      "id": 26,
+      "name": "奉贤海关",
+      "original": "环城西路3111号（奉贤综保区）",
+      "detail": "奉贤综保区"
+    },
+    {
+      "id": 27,
+      "name": "崇明海关",
+      "original": "崇明区长兴镇海舸路513号（长兴）",
+      "detail": "长兴"
+    },
+    {
+      "id": 28,
+      "name": "崇明海关",
+      "original": "崇明区城桥镇一江山路501号（南门）",
+      "detail": "南门"
+    },
+    {
+      "id": 29,
+      "name": "会展海关",
+      "original": "上海市延安西路2299号世贸商城11楼",
+      "detail": "11楼"
+    },
+    {
+      "id": 30,
+      "name": "吴淞海关",
+      "original": "上海市宝杨路800号"
+    },
+    {
+      "id": 31,
+      "name": "龙吴海关",
+      "original": "上海市闵行区浦星公路789号"
+    },
+    {
+      "id": 32,
+      "name": "外高桥保税区海关",
+      "original": "上海市浦东新区台中南路2号（外高桥保税区报关大厅）",
+      "detail": "外高桥保税区报关大厅"
+    },
+    {
+      "id": 33,
+      "name": "外高桥保税区海关",
+      "original": "上海市浦东新区申亚路1号（外高桥港综合保税区报关大厅）",
+      "detail": "外高桥港综合保税区报关大厅"
+    },
+    {
+      "id": 34,
+      "name": "科创海关",
+      "original": "上海市浦东新区丹桂路899号"
+    },
+    {
+      "id": 35,
+      "name": "钻交所海关",
+      "original": "上海市世纪大道1701号A14楼",
+      "detail": "A14楼"
+    }
+  ],
+  "sites": [
+    {
+      "id": "site-01",
+      "records": [
+        1
+      ],
+      "district": "浦东新区",
+      "address": "上海市浦东新区启航路866号",
+      "wgs84": [
+        121.791877,
+        31.166415
+      ],
+      "gcj02": [
+        121.796198,
+        31.164337
+      ],
+      "precision": "building",
+      "sources": [
+        {
+          "label": "浦东国际机场海关（上海市浦东新区启航路866号）",
+          "url": "https://map.baidu.com/mobile/webapp/place/detail/qt%3Dninf%26uid%3D161a0ed2b338c6515dd4feb7/",
+          "bd09": [
+            121.8025879,
+            31.1706903
+          ]
+        }
+      ]
+    },
+    {
+      "id": "site-02",
+      "records": [
+        2
+      ],
+      "district": "浦东新区",
+      "address": "上海市浦东新区民生路1208号",
+      "wgs84": [
+        121.544055,
+        31.227754
+      ],
+      "gcj02": [
+        121.548339,
+        31.225613
+      ],
+      "precision": "building",
+      "sources": [
+        {
+          "label": "中华人民共和国上海海关民生路办公区（上海市浦东新区民生路1208号）",
+          "url": "https://map.baidu.com/mobile/webapp/place/detail/qt%3Dninf%26uid%3Df9ceb8f81cfad293c33644e1/",
+          "bd09": [
+            121.554781,
+            31.2319155
+          ]
+        }
+      ]
+    },
+    {
+      "id": "site-03",
+      "records": [
+        3
+      ],
+      "district": "浦东新区",
+      "address": "上海市浦东新区华东路5021号",
+      "wgs84": [
+        121.673127,
+        31.224788
+      ],
+      "gcj02": [
+        121.677419,
+        31.222677
+      ],
+      "precision": "number",
+      "sources": [
+        {
+          "label": "上海市浦东新区华东路5021号",
+          "url": "https://map.baidu.com/mobile/webapp/search/search/qt%3Ds%26wd%3D%E5%8D%8E%E4%B8%9C%E8%B7%AF5021%E5%8F%B7%26c%3D289/vt=map",
+          "bd09": [
+            121.6838445,
+            31.2290435
+          ]
+        }
+      ]
+    },
+    {
+      "id": "site-04",
+      "records": [
+        4
+      ],
+      "district": "浦东新区",
+      "address": "上海市浦东新区惠南镇城南路380号",
+      "wgs84": [
+        121.751824,
+        31.042398
+      ],
+      "gcj02": [
+        121.756184,
+        31.040283
+      ],
+      "precision": "building",
+      "sources": [
+        {
+          "label": "上海海关驻南汇办事处（上海市浦东新区城南路380号）",
+          "url": "https://map.baidu.com/mobile/webapp/place/detail/qt%3Dninf%26uid%3Dcd9d05dddcfe93b785420e02/",
+          "bd09": [
+            121.7627287,
+            31.0460378
+          ]
+        }
+      ]
+    },
+    {
+      "id": "site-05",
+      "records": [
+        5
+      ],
+      "district": "长宁区",
+      "address": "上海市长宁区空港一路311号",
+      "wgs84": [
+        121.343414,
+        31.192857
+      ],
+      "gcj02": [
+        121.347988,
+        31.190941
+      ],
+      "precision": "building",
+      "sources": [
+        {
+          "label": "中华人民共和国上海虹桥机场海关（上海市长宁区空港一路311号）",
+          "url": "https://map.baidu.com/mobile/webapp/place/detail/qt%3Dninf%26uid%3D38e480372671f048373a7160/",
+          "bd09": [
+            121.3544694,
+            31.1969772
+          ]
+        }
+      ]
+    },
+    {
+      "id": "site-06",
+      "records": [
+        6,
+        16
+      ],
+      "district": "虹口区",
+      "address": "上海市虹口区杨树浦路18号",
+      "wgs84": [
+        121.506792,
+        31.252167
+      ],
+      "gcj02": [
+        121.5112,
+        31.250138
+      ],
+      "precision": "building",
+      "sources": [
+        {
+          "label": "上海浦江海关（上海市虹口区杨树浦路18号国际航运服务大厦）",
+          "url": "https://map.baidu.com/mobile/webapp/place/detail/qt%3Dninf%26uid%3D2a325b38e9083d60d92f2855/",
+          "bd09": [
+            121.517788,
+            31.2558379
+          ]
+        },
+        {
+          "label": "虹口海关航交所办公点（上海市虹口区杨树浦路18号）",
+          "url": "https://map.baidu.com/mobile/webapp/place/detail/uid=5a3b768af0f6bbff93114c1d/",
+          "bd09": [
+            121.517668,
+            31.255891
+          ]
+        }
+      ]
+    },
+    {
+      "id": "site-07",
+      "records": [
+        7
+      ],
+      "district": "浦东新区",
+      "address": "上海市浦东新区港建路889号",
+      "wgs84": [
+        121.655891,
+        31.320948
+      ],
+      "gcj02": [
+        121.660158,
+        31.318845
+      ],
+      "precision": "building",
+      "sources": [
+        {
+          "label": "上海外高桥港区海关（上海市浦东新区港建路889号）",
+          "url": "https://map.baidu.com/mobile/webapp/place/detail/qt%3Dninf%26uid%3Ded44905f94338a7cab175a84/",
+          "bd09": [
+            121.6666099,
+            31.3250289
+          ]
+        }
+      ]
+    },
+    {
+      "id": "site-08",
+      "records": [
+        8,
+        9
+      ],
+      "district": "宝山区",
+      "address": "上海市宝山区宝杨路1号2弄零点广场",
+      "wgs84": [
+        121.50018,
+        31.40489
+      ],
+      "gcj02": [
+        121.504626,
+        31.402935
+      ],
+      "precision": "building",
+      "sources": [
+        {
+          "label": "宝山海关（上海市宝山区友谊路街道宝杨路1弄2号零点广场5层513室）",
+          "url": "https://map.baidu.com/mobile/webapp/place/detail/qt%3Dninf%26uid%3D011555c9654d3e7f990050f2/",
+          "bd09": [
+            121.5111994,
+            31.4085773
+          ]
+        }
+      ],
+      "note": "表格写作“宝杨路1号2弄”，公开地图写作“宝杨路1弄2号”。标记位于两处信息共同指向的零点广场。"
+    },
+    {
+      "id": "site-09",
+      "records": [
+        10
+      ],
+      "district": "浦东新区",
+      "address": "上海市浦东新区水芸路980号",
+      "wgs84": [
+        121.927378,
+        30.909789
+      ],
+      "gcj02": [
+        121.931466,
+        30.907428
+      ],
+      "precision": "building",
+      "sources": [
+        {
+          "label": "中华人民共和国洋山海关（上海市浦东新区水芸路980号208室）",
+          "url": "https://map.baidu.com/mobile/webapp/place/detail/qt%3Dninf%26uid%3D167ecdc114f5b2179a0050fc/",
+          "bd09": [
+            121.9378816,
+            30.9137287
+          ]
+        }
+      ]
+    },
+    {
+      "id": "site-10",
+      "records": [
+        11
+      ],
+      "district": "静安区",
+      "address": "上海市静安区秣陵路355号",
+      "wgs84": [
+        121.447834,
+        31.251651
+      ],
+      "gcj02": [
+        121.452432,
+        31.24978
+      ],
+      "precision": "building",
+      "sources": [
+        {
+          "label": "上海铁路大厦（秣陵路355号）",
+          "url": "https://map.baidu.com/mobile/webapp/place/detail/qt%3Dninf%26uid%3Ddbf4d6ee0cc08c2b6fa3ccfc/",
+          "bd09": [
+            121.4588669,
+            31.256073
+          ]
+        }
+      ]
+    },
+    {
+      "id": "site-11",
+      "records": [
+        12
+      ],
+      "district": "静安区",
+      "address": "上海市静安区武定路458号",
+      "wgs84": [
+        121.446761,
+        31.236394
+      ],
+      "gcj02": [
+        121.45136,
+        31.234518
+      ],
+      "precision": "building",
+      "sources": [
+        {
+          "label": "洪安大厦（上海市静安区武定路458号）",
+          "url": "https://map.baidu.com/mobile/webapp/place/detail/qt%3Dninf%26uid%3Dcde9e2c7fbfd87b5e91e978b/",
+          "bd09": [
+            121.457801,
+            31.2408249
+          ]
+        }
+      ]
+    },
+    {
+      "id": "site-12",
+      "records": [
+        13
+      ],
+      "district": "黄浦区",
+      "address": "上海市黄浦区淮海中路8号兰生大厦",
+      "wgs84": [
+        121.475161,
+        31.227928
+      ],
+      "gcj02": [
+        121.479679,
+        31.22598
+      ],
+      "precision": "building",
+      "sources": [
+        {
+          "label": "兰生大厦（上海市黄浦淮海中路8号）",
+          "url": "https://map.baidu.com/mobile/webapp/place/detail/uid=9e6a851d190b1964f90cadfa",
+          "bd09": [
+            121.486244,
+            31.231807
+          ]
+        }
+      ]
+    },
+    {
+      "id": "site-13",
+      "records": [
+        14
+      ],
+      "district": "徐汇区",
+      "address": "上海市徐汇区宜山路900号C座",
+      "wgs84": [
+        121.395797,
+        31.173623
+      ],
+      "gcj02": [
+        121.400443,
+        31.171759
+      ],
+      "precision": "building",
+      "sources": [
+        {
+          "label": "科技产业化大楼-C楼（上海市徐汇区宜山路900号）",
+          "url": "https://map.baidu.com/mobile/webapp/place/detail/uid=750ec16522cf9e2a4c3a59da",
+          "bd09": [
+            121.406968,
+            31.17758
+          ]
+        }
+      ]
+    },
+    {
+      "id": "site-14",
+      "records": [
+        15
+      ],
+      "district": "虹口区",
+      "address": "上海市虹口区江杨南路9号",
+      "wgs84": [
+        121.463779,
+        31.308819
+      ],
+      "gcj02": [
+        121.468339,
+        31.306936
+      ],
+      "precision": "building",
+      "sources": [
+        {
+          "label": "中华人民共和国虹口海关（上海市虹口区江杨南路9号-5号）",
+          "url": "https://map.baidu.com/mobile/webapp/place/detail/uid=4d5c197a2c3a1bd5f03cbafb",
+          "bd09": [
+            121.474819,
+            31.312965
+          ]
+        }
+      ]
+    },
+    {
+      "id": "site-15",
+      "records": [
+        17
+      ],
+      "district": "杨浦区",
+      "address": "上海市杨浦区周家嘴路3688号云工场大厦北楼",
+      "wgs84": [
+        121.540225,
+        31.281135
+      ],
+      "gcj02": [
+        121.544525,
+        31.279026
+      ],
+      "precision": "building",
+      "sources": [
+        {
+          "label": "云工场北楼（上海市杨浦区定海路街道太和路1010号）",
+          "url": "https://map.baidu.com/mobile/webapp/place/detail/uid=6c6fbb9cde7ea0a451e5c5e8/",
+          "bd09": [
+            121.550944,
+            31.285272
+          ]
+        }
+      ],
+      "note": "表中门牌为周家嘴路3688号。公开地图将同一云工场北楼标在太和路1010号，标记按北楼定位。"
+    },
+    {
+      "id": "site-16",
+      "records": [
+        18
+      ],
+      "district": "闵行区",
+      "address": "上海市闵行区沪闵路6209号",
+      "wgs84": [
+        121.376946,
+        31.11283
+      ],
+      "gcj02": [
+        121.381572,
+        31.110922
+      ],
+      "precision": "building",
+      "sources": [
+        {
+          "label": "中华人民共和国莘庄海关（上海市闵行区沪闵路6209号）",
+          "url": "https://map.baidu.com/mobile/webapp/place/detail/uid=6913052361c28e09725e801d",
+          "bd09": [
+            121.388184,
+            31.116564
+          ]
+        }
+      ]
+    },
+    {
+      "id": "site-17",
+      "records": [
+        19
+      ],
+      "district": "嘉定区",
+      "address": "上海市嘉定区嘉罗公路221号",
+      "wgs84": [
+        121.256187,
+        31.379431
+      ],
+      "gcj02": [
+        121.260627,
+        31.377467
+      ],
+      "precision": "building",
+      "sources": [
+        {
+          "label": "中华人民共和国嘉定海关（上海市嘉定区嘉罗公路221号）",
+          "url": "https://map.baidu.com/mobile/webapp/place/detail/uid=40199179d02176f6a6da3914",
+          "bd09": [
+            121.267224,
+            31.383104
+          ]
+        }
+      ]
+    },
+    {
+      "id": "site-18",
+      "records": [
+        20
+      ],
+      "district": "嘉定区",
+      "address": "上海市嘉定区宝钱公路4500号",
+      "wgs84": [
+        121.163154,
+        31.399399
+      ],
+      "gcj02": [
+        121.16771,
+        31.39755
+      ],
+      "precision": "building",
+      "sources": [
+        {
+          "label": "嘉定出口加工区海关（上海市嘉定区徐行镇宝钱公路4500号）",
+          "url": "https://map.baidu.com/mobile/webapp/place/detail/qt=ninf&uid=323cb99f57bd40cae9f853ed&industry=life/showall=1",
+          "bd09": [
+            121.174206,
+            31.403502
+          ]
+        }
+      ]
+    },
+    {
+      "id": "site-19",
+      "records": [
+        21
+      ],
+      "district": "金山区",
+      "address": "上海市金山区卫新路11号",
+      "wgs84": [
+        121.332873,
+        30.723673
+      ],
+      "gcj02": [
+        121.337384,
+        30.721473
+      ],
+      "precision": "building",
+      "sources": [
+        {
+          "label": "中华人民共和国金山海关（上海市金山区卫新路11号）",
+          "url": "https://map.baidu.com/mobile/webapp/place/detail/uid=f1f5cac5d0d9759936b06c31",
+          "bd09": [
+            121.343829,
+            30.727698
+          ]
+        }
+      ]
+    },
+    {
+      "id": "site-20",
+      "records": [
+        21
+      ],
+      "district": "金山区",
+      "address": "上海市金山区金一东路9号",
+      "wgs84": [
+        121.336891,
+        30.716245
+      ],
+      "gcj02": [
+        121.34141,
+        30.714049
+      ],
+      "precision": "building",
+      "sources": [
+        {
+          "label": "金山海关金一东路办公区（上海市金山区金一东路9号）",
+          "url": "https://map.baidu.com/mobile/webapp/place/detail/uid=d82d6697847e88a7d518b736",
+          "bd09": [
+            121.347864,
+            30.720207
+          ]
+        }
+      ]
+    },
+    {
+      "id": "site-21",
+      "records": [
+        22
+      ],
+      "district": "奉贤区",
+      "address": "上海市奉贤区环华路8号",
+      "wgs84": [
+        121.462288,
+        30.815694
+      ],
+      "gcj02": [
+        121.466811,
+        30.813549
+      ],
+      "precision": "building",
+      "sources": [
+        {
+          "label": "中华人民共和国金山海关(化工区)（奉贤区化学工业区环华路8号）",
+          "url": "https://map.baidu.com/mobile/webapp/place/detail/uid=c4c6de69915b3393be4842c5/",
+          "bd09": [
+            121.473276,
+            30.819605
+          ]
+        }
+      ]
+    },
+    {
+      "id": "site-22",
+      "records": [
+        23
+      ],
+      "district": "松江区",
+      "address": "上海市松江区荣乐东路2001号",
+      "wgs84": [
+        121.250559,
+        31.018889
+      ],
+      "gcj02": [
+        121.254967,
+        31.016753
+      ],
+      "precision": "building",
+      "sources": [
+        {
+          "label": "中华人民共和国松江海关（上海市松江区荣乐东路2001号松江工业区）",
+          "url": "https://map.baidu.com/mobile/webapp/place/detail/uid=c2e63a1295f679cef4eafc7c",
+          "bd09": [
+            121.261561,
+            31.022402
+          ]
+        }
+      ]
+    },
+    {
+      "id": "site-23",
+      "records": [
+        24
+      ],
+      "district": "青浦区",
+      "address": "上海市青浦区北青公路8118号",
+      "wgs84": [
+        121.147978,
+        31.1896
+      ],
+      "gcj02": [
+        121.152545,
+        31.187694
+      ],
+      "precision": "building",
+      "sources": [
+        {
+          "label": "青浦海关驻青浦出口加工区办事处（上海市青浦区北青公路8118号）",
+          "url": "https://map.baidu.com/mobile/webapp/place/detail/uid=4b57b9e43ca691449122e0d5",
+          "bd09": [
+            121.159107,
+            31.193404
+          ]
+        }
+      ]
+    },
+    {
+      "id": "site-24",
+      "records": [
+        25
+      ],
+      "district": "奉贤区",
+      "address": "上海市奉贤区解放东路123号",
+      "wgs84": [
+        121.488223,
+        30.923124
+      ],
+      "gcj02": [
+        121.49267,
+        30.92097
+      ],
+      "precision": "building",
+      "sources": [
+        {
+          "label": "奉贤海关 · 上海市奉贤区南桥镇解放东路123号",
+          "url": "https://map.baidu.com/mobile/webapp/place/detail/qt=ninf&uid=d3695abf5a496074f32d83a9&industry=life/showall=1",
+          "bd09": [
+            121.499239,
+            30.926627
+          ]
+        }
+      ]
+    },
+    {
+      "id": "site-25",
+      "records": [
+        26
+      ],
+      "district": "奉贤区",
+      "address": "上海市奉贤区环城西路3111号",
+      "wgs84": [
+        121.429337,
+        30.954295
+      ],
+      "gcj02": [
+        121.433944,
+        30.952292
+      ],
+      "precision": "building",
+      "sources": [
+        {
+          "label": "中华人民共和国奉贤海关环城西路办公区 · 上海市奉贤区环城西路与环城北路交叉路口往西南约110米",
+          "url": "https://map.baidu.com/mobile/webapp/place/detail/qt=ninf&uid=95a87dea38ab5cffb74f54a5&industry=life/showall=1",
+          "bd09": [
+            121.440349,
+            30.958636
+          ]
+        }
+      ]
+    },
+    {
+      "id": "site-26",
+      "records": [
+        27
+      ],
+      "district": "崇明区",
+      "address": "上海市崇明区长兴镇海舸路513号",
+      "wgs84": [
+        121.697028,
+        31.391096
+      ],
+      "gcj02": [
+        121.701378,
+        31.389092
+      ],
+      "precision": "building",
+      "sources": [
+        {
+          "label": "中华人民共和国崇明海关 · 上海市崇明区海舸路513号",
+          "url": "https://map.baidu.com/mobile/webapp/place/detail/qt=ninf&uid=189ed245544dfcbf72210b83&industry=life/showall=1",
+          "bd09": [
+            121.707828,
+            31.39525
+          ]
+        }
+      ]
+    },
+    {
+      "id": "site-27",
+      "records": [
+        28
+      ],
+      "district": "崇明区",
+      "address": "上海市崇明区城桥镇一江山路501号",
+      "wgs84": [
+        121.403752,
+        31.626625
+      ],
+      "gcj02": [
+        121.408438,
+        31.624884
+      ],
+      "precision": "building",
+      "sources": [
+        {
+          "label": "上海海关驻崇明办事处 · 上海市崇明区一江山路501号",
+          "url": "https://map.baidu.com/mobile/webapp/place/detail/qt=ninf&uid=fa835ce2c136f4b7e812e455&industry=life/showall=1",
+          "bd09": [
+            121.414941,
+            31.630853
+          ]
+        }
+      ]
+    },
+    {
+      "id": "site-28",
+      "records": [
+        29
+      ],
+      "district": "长宁区",
+      "address": "上海市长宁区延安西路2299号世贸商城",
+      "wgs84": [
+        121.396238,
+        31.203714
+      ],
+      "gcj02": [
+        121.400886,
+        31.201865
+      ],
+      "precision": "building",
+      "sources": [
+        {
+          "label": "上海世贸商城 · 上海市长宁区延安西路2299号",
+          "url": "https://map.baidu.com/mobile/webapp/place/detail/qt=ninf&uid=190ef1546cfccbad71455b13&industry=life/showall=1",
+          "bd09": [
+            121.407431,
+            31.207699
+          ]
+        }
+      ]
+    },
+    {
+      "id": "site-29",
+      "records": [
+        30
+      ],
+      "district": "宝山区",
+      "address": "上海市宝山区宝杨路800号",
+      "wgs84": [
+        121.482992,
+        31.400456
+      ],
+      "gcj02": [
+        121.487498,
+        31.398551
+      ],
+      "precision": "building",
+      "sources": [
+        {
+          "label": "中华人民共和国上海吴淞海关 · 宝杨路800号",
+          "url": "https://map.baidu.com/mobile/webapp/place/detail/qt=ninf&uid=8703cba88842a700a2d23003&industry=life/showall=1",
+          "bd09": [
+            121.494057,
+            31.404257
+          ]
+        }
+      ]
+    },
+    {
+      "id": "site-30",
+      "records": [
+        31
+      ],
+      "district": "闵行区",
+      "address": "上海市闵行区浦星公路789号",
+      "wgs84": [
+        121.500464,
+        31.10602
+      ],
+      "gcj02": [
+        121.504883,
+        31.103936
+      ],
+      "precision": "building",
+      "sources": [
+        {
+          "label": "中国海关 · 浦江镇浦星公路789号海关大楼",
+          "url": "https://map.baidu.com/mobile/webapp/place/detail/qt=ninf&uid=e23a1bb62b14c304c52ba1a1&industry=life/showall=1",
+          "bd09": [
+            121.511491,
+            31.109589
+          ]
+        }
+      ]
+    },
+    {
+      "id": "site-31",
+      "records": [
+        32
+      ],
+      "district": "浦东新区",
+      "address": "上海市浦东新区台中南路2号",
+      "wgs84": [
+        121.601846,
+        31.317538
+      ],
+      "gcj02": [
+        121.606054,
+        31.315373
+      ],
+      "precision": "building",
+      "sources": [
+        {
+          "label": "保税区海关报关大厅 · 上海市浦东新区台中南路2号保税区海关大楼",
+          "url": "https://map.baidu.com/mobile/webapp/place/detail/qt=ninf&uid=17cd4b491fb833649b68b4d1&industry=life/showall=1",
+          "bd09": [
+            121.612619,
+            31.321099
+          ]
+        }
+      ]
+    },
+    {
+      "id": "site-32",
+      "records": [
+        33
+      ],
+      "district": "浦东新区",
+      "address": "上海市浦东新区申亚路1号",
+      "wgs84": [
+        121.566349,
+        31.365989
+      ],
+      "gcj02": [
+        121.570593,
+        31.363862
+      ],
+      "precision": "number",
+      "sources": [
+        {
+          "label": "申亚路1号 · 浦东新区",
+          "url": "https://map.baidu.com/mobile/webapp/search/search/qt%3Ds%26wd%3D%E7%94%B3%E4%BA%9A%E8%B7%AF1%E5%8F%B7%26c%3D289/vt=map",
+          "bd09": [
+            121.577027,
+            31.370176
+          ]
+        }
+      ]
+    },
+    {
+      "id": "site-33",
+      "records": [
+        34
+      ],
+      "district": "浦东新区",
+      "address": "上海市浦东新区丹桂路899号",
+      "wgs84": [
+        121.623103,
+        31.222496
+      ],
+      "gcj02": [
+        121.627314,
+        31.220303
+      ],
+      "precision": "building",
+      "sources": [
+        {
+          "label": "中华人民共和国上海海关驻科创中心办事处 · 上海市浦东新区丹桂路899号张江跨境科创中心",
+          "url": "https://map.baidu.com/mobile/webapp/place/detail/qt=ninf&uid=1920db7f223190e81811d51d&industry=life/showall=1",
+          "bd09": [
+            121.633917,
+            31.22597
+          ]
+        }
+      ]
+    },
+    {
+      "id": "site-34",
+      "records": [
+        35
+      ],
+      "district": "浦东新区",
+      "address": "上海市浦东新区世纪大道1701号中国钻石交易中心A栋",
+      "wgs84": [
+        121.531951,
+        31.226633
+      ],
+      "gcj02": [
+        121.536272,
+        31.224521
+      ],
+      "precision": "building",
+      "sources": [
+        {
+          "label": "中国钻石交易中心A栋 · 上海市浦东新区世纪大道1701号",
+          "url": "https://map.baidu.com/mobile/webapp/place/detail/qt=ninf&uid=63e3cf11b9e43729ca291591&industry=life/showall=1",
+          "bd09": [
+            121.54276,
+            31.230643
+          ]
+        }
+      ]
+    }
+  ]
+}

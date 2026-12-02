@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#113f42">
+  <meta name="description" content="按行政区、海关名称或门牌查找上海海关各隶属海关的办公地址、楼层与报关大厅。">
+  <title>上海海关办公地图</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/compass.svg">
+  <link rel="stylesheet" href="./vendor/leaflet.css">
+  <link rel="stylesheet" href="./vendor/MarkerCluster.css">
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./vendor/leaflet.js"></script>
+  <script defer src="./vendor/protomaps-leaflet.js"></script>
+  <script defer src="./vendor/leaflet.markercluster.js"></script>
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.7" cy="10.7" r="6.8"/><path d="m16 16 4.7 4.7"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M19.2 10c0 5-7.2 11-7.2 11S4.8 15 4.8 10a7.2 7.2 0 1 1 14.4 0Z"/><circle cx="12" cy="10" r="2.3"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="m3 8 9-4.8L21 8l-9 4.8L3 8Zm0 4.1 9 4.8 9-4.8M3 16.3l9 4.7 9-4.7"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6.1C9.7 4.4 6.9 4.1 3 4.8v13.6c3.6-.6 6.7-.1 9 1.5 2.3-1.6 5.4-2.1 9-1.5V4.8c-3.9-.7-6.7-.4-9 1.3Zm0 0v13.8"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="m6.5 9.5 5.5 5.3 5.5-5.3"/></symbol>
+    <symbol id="i-frame" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/><circle cx="12" cy="12" r="2.6"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="i-route" viewBox="0 0 24 24"><path d="m20.3 3.8-6.1 16.6-3.1-7.5-7.5-3.1 16.7-6Z"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"/></symbol>
+    <symbol id="i-building" viewBox="0 0 24 24"><path d="M3 21h18M6 21V4l11-1v18m0-13h3v13M9 7h1m3-.4h1M9 11h1m3-.4h1M9 15h1m3-.4h1"/></symbol>
+  </svg>
+
+  <header class="topbar">
+    <div class="brand"><img src="./assets/compass.svg" width="39" height="39" alt=""><h1>上海海关办公地图</h1></div>
+    <button type="button" class="about-btn" id="open-about"><svg class="icon"><use href="#i-book"/></svg>数据说明</button>
+  </header>
+
+  <main class="layout">
+    <aside class="directory" id="directory" aria-labelledby="directory-title">
+      <div class="directory-head">
+        <h2 id="directory-title">地点目录</h2>
+        <p class="summary" id="summary">正在读取办公地址…</p>
+        <div class="search-field">
+          <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
+          <input id="search" type="search" aria-label="搜索海关、地址或大厅" placeholder="搜索海关或地址" autocomplete="off" enterkeyhint="search">
+          <button class="clear-search" id="clear-search" type="button" aria-label="清除搜索" hidden><svg class="icon"><use href="#i-close"/></svg></button>
+        </div>
+        <div class="filter-row">
+          <div class="district-filter">
+            <svg class="icon" aria-hidden="true"><use href="#i-layers"/></svg>
+            <select id="district" aria-label="按行政区筛选"><option value="">全部行政区</option></select>
+            <svg class="icon caret" aria-hidden="true"><use href="#i-down"/></svg>
+          </div>
+          <span class="result-count" id="result-count" aria-live="polite"></span>
+        </div>
+      </div>
+      <div class="result-scroll" id="result-scroll"><ul id="results" class="result-list" aria-label="办公地址列表"></ul>
+        <div id="empty" class="empty" hidden>
+          <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
+          <h3>没有找到匹配的地址</h3><p>试试路名、门牌号，或清除行政区筛选。</p>
+          <button type="button" class="text-btn" id="reset-search">清除筛选</button>
+        </div>
+      </div>
+    </aside>
+
+    <section class="map-shell" aria-label="办公地点交互地图">
+      <div id="map" aria-label="上海海关办公地点地图，可使用方向键平移"></div>
+      <button class="overview map-float" id="overview" type="button"><svg class="icon"><use href="#i-frame"/></svg>全市总览</button>
+      <div class="north" aria-label="上方为北"><span>北</span><svg viewBox="0 0 20 32" aria-hidden="true"><path d="m10 1 6.6 24L10 20Z" fill="#244f51"/><path d="M10 1 3.4 25 10 20Z" fill="#fffdf5" stroke="#244f51" stroke-width="1.1"/></svg></div>
+      <div class="zoom map-float" aria-label="地图缩放">
+        <button type="button" id="zoom-in" aria-label="放大地图" title="放大"><svg class="icon"><use href="#i-plus"/></svg></button>
+        <button type="button" id="zoom-out" aria-label="缩小地图" title="缩小"><svg class="icon"><use href="#i-minus"/></svg></button>
+      </div>
+      <div id="legend" class="legend map-float"><span><i class="legend-dot"></i>办公地址</span><span><i class="legend-cluster">2</i>相邻地址</span></div>
+    </section>
+
+    <section class="detail" id="detail" aria-labelledby="detail-title" hidden>
+      <button class="close" id="close-detail" type="button" aria-label="关闭地点详情"><svg class="icon"><use href="#i-close"/></svg></button>
+      <div id="detail-content"></div>
+    </section>
+  </main>
+
+  <dialog id="about" aria-labelledby="about-title">
+    <button class="close" type="button" id="close-about" aria-label="关闭数据说明"><svg class="icon"><use href="#i-close"/></svg></button>
+    <div class="dialog-icon"><svg class="icon"><use href="#i-book"/></svg></div>
+    <h2 id="about-title">数据说明</h2>
+    <h3>办公地点</h3>
+    <p id="data-notes">海关名称、门牌、窗口及楼层信息来自《上海海关各隶属海关办公地点》表格。</p>
+    <p>同址的机构和窗口共用一个标记。金山海关在一条记录中列出的两个门牌分别标注。点击地点可查看表格原文和定位来源。</p>
+    <h3>地图与定位</h3>
+    <p>坐标根据公开门牌和楼宇位置补充。近似点在详情中标明定位依据。数字圆点表示相邻地址的数量，点击可展开放大。</p>
+    <p class="credits">底图来自 <a href="https://protomaps.com/" target="_blank" rel="noopener noreferrer">Protomaps</a> 和 <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap 贡献者</a>。</p>
+  </dialog>
+  <noscript><p class="noscript">请启用 JavaScript 以使用交互地图。</p></noscript>
+</body>
+</html>
