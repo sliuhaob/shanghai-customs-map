@@ -78,6 +78,7 @@ h1, h2, h3, p { margin: 0; }
 .overview, .legend, .zoom, .north { position: absolute; z-index: 550; }
 .overview { gap: 8px; left: 18px; top: 18px; padding: 0 13px; height: 38px; color: #264c45; font-size: .88rem; font-weight: 600; }
 .overview:hover, .zoom button:hover:enabled, .secondary-action:hover { background: #eef4ec; }
+.map-loading { position: absolute; z-index: 550; left: 133px; top: 22px; padding: 5px 10px; color: #466456; font-size: .82rem; pointer-events: none; }
 .north { top: 14px; right: 21px; display: grid; justify-items: center; pointer-events: none; color: #365650; text-shadow: 0 1px 2px white; }
 .north span { font-size: .77rem; font-weight: 650; }
 .north svg { width: 18px; height: 30px; filter: drop-shadow(0 1px 1px #ffffffd9); }
@@ -154,6 +155,7 @@ dialog .credits { font-size: .84rem; }
   .place { padding: 12px 17px; }
   .place-address { margin-top: 3px; }
   .overview { top: 10px; left: 11px; height: 33px; padding: 0 10px; }
+  .map-loading { left: 116px; top: 12px; }
   .north { top: 8px; right: 15px; }
   .north svg { height: 24px; }
   .zoom { right: 10px; bottom: 27px; }

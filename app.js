@@ -64,12 +64,26 @@ function makeMap() {
     symbolizer: new protomapsL.LineSymbolizer({color: '#c6bea6', width: protomapsL.linear([[6, .6], [10, 2], [13, 3.3], [16, 8.5], [18, 16.5]])}),
   });
   const base = {paintRules: rules, labelRules: protomapsL.labelRules(palette, 'zh'), noWrap: true, tileDelay: 1};
-  protomapsL.leafletLayer({...base, url: './assets/shanghai.pmtiles', maxDataZoom: 13,
+  const region = protomapsL.leafletLayer({...base, url: './assets/shanghai.pmtiles', maxDataZoom: 13,
     backgroundColor: palette.earth,
     attribution: '<a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© OpenStreetMap</a> · <a href="https://protomaps.com/" target="_blank" rel="noopener noreferrer">Protomaps</a>',
   }).addTo(map);
   // Detail tiles have transparent surroundings, so the city map stays visible between offices.
-  protomapsL.leafletLayer({...base, url: './assets/streets.pmtiles', minZoom: 15, maxDataZoom: 15, zIndex: 2, attribution: ''}).addTo(map);
+  const streets = protomapsL.leafletLayer({...base, url: './assets/streets.pmtiles', minZoom: 15, maxDataZoom: 15, zIndex: 2, attribution: ''}).addTo(map);
+  const status = byId('map-loading');
+  let loadingTimer;
+  function showLoadState() {
+    if (region.isLoading() || (map.getZoom() >= streets.options.minZoom && streets.isLoading())) {
+      loadingTimer ??= window.setTimeout(() => { status.hidden = false; }, 650);
+    } else {
+      window.clearTimeout(loadingTimer);
+      loadingTimer = undefined;
+      status.hidden = true;
+    }
+  }
+  region.on('loading load', showLoadState);
+  streets.on('loading load', showLoadState);
+  map.on('zoomend', showLoadState);
 
   const group = L.markerClusterGroup({
     animate: !reducedMotion, showCoverageOnHover: false, maxClusterRadius: zoom => zoom <= 10 ? 45 : 38,
